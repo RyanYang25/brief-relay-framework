@@ -3,6 +3,9 @@ role: Project single entry point + evolution engine
 produced_by: Update SOP (auto/manual trigger)
 consumed_by: All agents and human successors; read at the start of every session
 update_trigger: After any status/decision/file-structure change
+last_updated: YYYY-MM-DD
+brf_version: v1.16            # required at project root (v1.16 birth check): the BRF spec version this project follows; fill at initialization
+environment: single-machine ({ROOT}=this repo root); multi-environment projects point to the environment topology table (spec 23.2)
 upstream: context/current.md (active state), context/standards.md (constraints)
 downstream: context/current.md → context/standards.md → {meeting-notes-dir}/
 -->
@@ -72,7 +75,7 @@ This framework does not rely on "auto-sync on interruption"; it relies on the re
 
 ## 7. Update SOP (mandatory)
 <!-- On "update brief/status", find the matching scenario first, then update linked files together—don't edit this file alone.
-     Full SOP (7 scenarios) is in the spec 简报接力-v1.0.md chapter 8. -->
+     Full SOP (7 scenarios) is in the spec Brief-Relay-Framework.md chapter 8. -->
 - New meeting note → store in {meeting-notes-dir}/ → update current.md → sync this file's "current status"
 - Task status change → update current.md → sync this file if it affects the whole project
 - Important decision → update current.md (with rationale) → sync this file → record in PROJECT_GUIDANCE.md

@@ -1,9 +1,8 @@
 <!--
-Nature: sensitive file (Chapter XXIV, 24.2 / 24.6)
-Records the true values of this project's out-of-workspace deployment artifacts
-(live path / purpose / workspace copy / restore method / contains-credentials).
-Discipline: (1) never enters a public release package; (2) never mirrored wholesale into a public repo or network share; (3) credential-bearing artifacts must not be copied (24.5).
-When referring to this file in public, use placeholders only ({DEPLOY_DIR} / {HOST_IP} / {HOST_NAME}).
+Nature: this file is a placeholder template (shipped in the public starter package); only instances filled with true values are sensitive files (Chapter XXIV, 24.2 / 24.6).
+The template demonstrates the manifest structure; after copying it into your project and filling in true values (live path / purpose / workspace copy / restore method / contains-credentials), the instance is subject to the discipline below.
+Discipline (applies to instances filled with true values): (1) never enters a public release package; (2) never mirrored wholesale into a public repo or network share; (3) credential-bearing artifacts must not be copied (24.5).
+When referring to an instance in public, use placeholders only ({DEPLOY_DIR} / {HOST_IP} / {HOST_NAME}).
 -->
 
 # Deployment Manifest - {Project Name}
