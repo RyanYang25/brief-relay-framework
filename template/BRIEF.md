@@ -4,7 +4,7 @@ produced_by: 更新 SOP（自动/手动触发）
 consumed_by: 所有 Agent 与人类接手者，每次会话开头必读
 update_trigger: 任何状态/决策/文件结构变更后
 last_updated: YYYY-MM-DD
-brf_version: v1.16            # 项目根必填（v1.16 出生检查）：本项目遵循的 BRF 规范版本，新建项目照填
+brf_version: v1.17            # 项目根必填（v1.16 出生检查）：本项目遵循的 BRF 规范版本，新建项目照填
 environment: 单机（{ROOT}=本仓库根）；多环境项目填环境拓扑表指针（规范 23.2）
 upstream: context/current.md（活跃状态）、context/standards.md（约束）
 downstream: context/current.md → context/standards.md → {会议记录目录}/

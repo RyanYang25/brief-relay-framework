@@ -1,4 +1,4 @@
-[![Version](https://img.shields.io/badge/version-v1.16-blue)](https://github.com/RyanYang25/brief-relay-framework)
+[![Version](https://img.shields.io/badge/version-v1.17-blue)](https://github.com/RyanYang25/brief-relay-framework)
 [![License](https://img.shields.io/badge/license-MIT-green)](https://github.com/RyanYang25/brief-relay-framework/blob/main/LICENSE)
 [![Language](https://img.shields.io/badge/language-Markdown-lightgrey)](https://github.com/RyanYang25/brief-relay-framework)
 [![Platform](https://img.shields.io/badge/platform-agnostic-orange)](https://github.com/RyanYang25/brief-relay-framework)
@@ -46,7 +46,7 @@ Agent 上下文接力 / 记忆是活跃方向，BRF 与三类常见路线刻意�
 | 向量记忆 / 知识图谱 | embedding 检索、数据库、运行时服务 | 零运行时、零外部依赖，用目录结构 + 契约头 + 指针代替向量检索 |
 | 规格驱动 / 多 Agent 框架 | 重型流程模板或代码编排框架 | 是轻量方法论而非框架：不规定开发流程，只解决"上下文如何在 Agent / 平台 / 会话间不丢、且可被信任" |
 
-**BRF 的生态位**：领域无关、纯 Markdown、平台中立、零依赖——一套"文件怎么组织、交接怎么可信、状态怎么可验证、流程怎么按场景弹性"的约定，可单独使用，也可作为上述任何重型方案的底层上下文层。v1.7 新增「交接可信化」（验证声明 / UNKNOWN 账本 / 交接质量五问 / 文档健康门禁）；v1.8 新增「流程弹性」（接手意图分类 / 任务规模分级 / standards 宪法对齐），让大任务不丢深度、小任务不被流程压重；v1.9 新增「多 Agent 并行协作」（物理副本隔离 / 接力文档单写者 / 认领即声明 / 显式合并 / 标识唯一），补上 BRF 一直隐含却从未写明的"同一时刻只有一个写者持棒"前提；v1.10 新增「规则资产化机制」（可执行五要素 / 兜底出口强制 / 规则自迭代），把"怎么做"沉淀为可复用的明文规则文件，避免 Agent 临场猜、强行归类制造脏数据。
+**BRF 的生态位**：领域无关、纯 Markdown、平台中立、零依赖——一套"文件怎么组织、交接怎么可信、状态怎么可验证、流程怎么按场景弹性"的约定，可单独使用，也可作为上述任何重型方案的底层上下文层。各版本演进见下方「核心功能」表与规范首部版本说明，历史版本由 git tag 锚定。
 
 ---
 
@@ -70,6 +70,7 @@ Agent 上下文接力 / 记忆是活跃方向，BRF 与三类常见路线刻意�
 | 14 | **部署件留痕（v1.14）** | 工作区外运行侧（常驻服务 / 守护与启动项 / 生成产物）的接手治理——部署台账（跟线走，五列：现场路径 / 作用 / 工作区副本 / 恢复方法 / 是否含凭据 + 「未覆盖」节，所有项目强制）+ 可重建性（现场能跑 ≠ 换机可重建，进验证声明第五段）+ 临时产物三出口 + 凭据禁镜像（内同步维度）——接手者不再拿到"能读不能跑"的项目 |
 | 15 | **会话级写回（v1.15）** | 不用人到每个对话框提醒 Agent 更新——更新触发过去按"事件"设计，普通对话不产事件，写回实际押在"人的记性 + 模型长上下文"上。三件不依赖记性的机制：会话流水 journal（`project-context/journal/`，append-only 五行，单次写回约 30 秒）+ 交付末尾写回声明（缺行即未交付，用户零成本验收）+ 门禁陈旧检测（current 时间戳对照项目 mtime / 当日无流水 / 写回断档，只报不写）——漏写回从"不可见"变成"可查" |
 | 16 | **体系巡检与项目生命周期（v1.16）** | 从"单项目交接"扩到"多项目体系治理"——体系巡检（一个脚本扫全部项目根输出跨项目健康表，与单项目门禁互补为广度 vs 深度，只报不写）+ 项目准入分级与出生检查（完整 BRF / 轻量档 / 登记变体三档，新项目必填 `brf_version`，模板补字段堵"出生即缺"）+ 入口变体登记（允许 KB-BRIEF.md 等变体，@master 声明 `entry_file`/`journal_dir`，不强制改名）+ 项目关闭与功能迁移（旧根标归档+指针不删除）+ 写回断档判据升级（BRIEF mtime 晚于 journal→WARN，stage 日期反向失真→ERROR）+ 环境复核触发 + "存在但不可读"协议出口 |
+| 17 | **可选检查层、发布对账与接力验收（v1.17）** | 把"检查、对账、验收"从自觉变成机制——可选只读检查层（规范不依赖工具、工具不进公开包；脱敏 / 中英一致性 / 发布记录 lint 三项机检只定义检查项，实现自选、只报不写，人工核对仍是基线）+ 发布后对账（远程 tag / main / BRIEF stage / current Resolved / 平台入口五源一致，回读核验是发布动作的组成部分，远程读失败标未验证，CDN 缓存滞后不判失败）+ 接力验收（接手决策图谱四场景 SOP + 空白会话验收五问，与交棒侧五问对应的接收侧门） |
 
 ---
 
@@ -126,16 +127,16 @@ brief-relay-framework/
 └── 方法规范（权威交付物，根目录·去版本后缀）
     ├── 简报接力.md                          ← 方法规范（中文，当前版）
     └── Brief-Relay-Framework.md            ← Method Spec (English, current)
-> 历史版本（v1.0 / v1.1 / v1.2 / v1.3 / v1.4 / v1.5 / v1.6 / v1.7 / v1.8 / v1.9 / v1.10 / v1.11 / v1.12 / v1.13 / v1.15）已通过 git tag 锚定，不在根目录堆副本；`git checkout v1.15` 可取回。v1.14 未单独发版，其内容随 v1.15 一并上线。
+> 历史版本（v1.0–v1.16）已通过 git tag 锚定，不在根目录堆副本；`git checkout v1.16` 可取回。v1.14 未单独发版，其内容随 v1.15 一并上线。
 ```
 
 ---
 
 ## 文档（Documentation）
 
-- **方法规范（中文 · 当前 v1.16）**：[简报接力.md](简报接力.md)
-- **Method Spec (English · current v1.16)**：[Brief-Relay-Framework.md](Brief-Relay-Framework.md)
-- **历史版本（v1.0 – v1.15）**：通过 git tag 锚定，[`git checkout v1.15`](https://github.com/RyanYang25/brief-relay-framework/tags) 可取回，根目录不堆副本（v1.14 未单独发版，内容随 v1.15 一并上线）
+- **方法规范（中文 · 当前 v1.17）**：[简报接力.md](简报接力.md)
+- **Method Spec (English · current v1.17)**：[Brief-Relay-Framework.md](Brief-Relay-Framework.md)
+- **历史版本（v1.0 – v1.16）**：通过 git tag 锚定，[`git checkout v1.16`](https://github.com/RyanYang25/brief-relay-framework/tags) 可取回，根目录不堆副本（v1.14 未单独发版，内容随 v1.15 一并上线）
 - **开箱模板**：[template/](template/)
 - **贡献指南**：[CONTRIBUTING.md](CONTRIBUTING.md)
 
