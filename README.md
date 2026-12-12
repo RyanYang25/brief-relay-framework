@@ -1,4 +1,4 @@
-[![Version](https://img.shields.io/badge/version-v1.17-blue)](https://github.com/RyanYang25/brief-relay-framework)
+[![Version](https://img.shields.io/badge/version-v1.18-blue)](https://github.com/RyanYang25/brief-relay-framework)
 [![License](https://img.shields.io/badge/license-MIT-green)](https://github.com/RyanYang25/brief-relay-framework/blob/main/LICENSE)
 [![Language](https://img.shields.io/badge/language-Markdown-lightgrey)](https://github.com/RyanYang25/brief-relay-framework)
 [![Platform](https://img.shields.io/badge/platform-agnostic-orange)](https://github.com/RyanYang25/brief-relay-framework)
@@ -71,6 +71,7 @@ Agent 上下文接力 / 记忆是活跃方向，BRF 与三类常见路线刻意�
 | 15 | **会话级写回（v1.15）** | 不用人到每个对话框提醒 Agent 更新——更新触发过去按"事件"设计，普通对话不产事件，写回实际押在"人的记性 + 模型长上下文"上。三件不依赖记性的机制：会话流水 journal（`project-context/journal/`，append-only 五行，单次写回约 30 秒）+ 交付末尾写回声明（缺行即未交付，用户零成本验收）+ 门禁陈旧检测（current 时间戳对照项目 mtime / 当日无流水 / 写回断档，只报不写）——漏写回从"不可见"变成"可查" |
 | 16 | **体系巡检与项目生命周期（v1.16）** | 从"单项目交接"扩到"多项目体系治理"——体系巡检（一个脚本扫全部项目根输出跨项目健康表，与单项目门禁互补为广度 vs 深度，只报不写）+ 项目准入分级与出生检查（完整 BRF / 轻量档 / 登记变体三档，新项目必填 `brf_version`，模板补字段堵"出生即缺"）+ 入口变体登记（允许 KB-BRIEF.md 等变体，@master 声明 `entry_file`/`journal_dir`，不强制改名）+ 项目关闭与功能迁移（旧根标归档+指针不删除）+ 写回断档判据升级（BRIEF mtime 晚于 journal→WARN，stage 日期反向失真→ERROR）+ 环境复核触发 + "存在但不可读"协议出口 |
 | 17 | **可选检查层、发布对账与接力验收（v1.17）** | 把"检查、对账、验收"从自觉变成机制——可选只读检查层（规范不依赖工具、工具不进公开包；脱敏 / 中英一致性 / 发布记录 lint 三项机检只定义检查项，实现自选、只报不写，人工核对仍是基线）+ 发布后对账（远程 tag / main / BRIEF stage / current Resolved / 平台入口五源一致，回读核验是发布动作的组成部分，远程读失败标未验证，CDN 缓存滞后不判失败）+ 接力验收（接手决策图谱四场景 SOP + 空白会话验收五问，与交棒侧五问对应的接收侧门） |
+| 18 | **日期判读与路径核验（v1.18）** | 25.4 补「复核顺序」三问（已经发生了什么 / 哪些只是计划 / 新流水改变了状态吗）——日期一致≠新鲜，维护不等于业务进展，期限已过不等于完成，证据不足记 UNKNOWN、不从流水或文件时间倒推进度；26.3 补「路径核验」——声明的 journal_dir 失效报异常、不静默回退其他目录，双 current 布局报歧义、不按修改时间选取；入口模板补「当前状态」写法提示（结果 + 阻塞 + 下一步指针） |
 
 ---
 
@@ -127,16 +128,16 @@ brief-relay-framework/
 └── 方法规范（权威交付物，根目录·去版本后缀）
     ├── 简报接力.md                          ← 方法规范（中文，当前版）
     └── Brief-Relay-Framework.md            ← Method Spec (English, current)
-> 历史版本（v1.0–v1.16）已通过 git tag 锚定，不在根目录堆副本；`git checkout v1.16` 可取回。v1.14 未单独发版，其内容随 v1.15 一并上线。
+> 历史版本（v1.0–v1.17）已通过 git tag 锚定，不在根目录堆副本；`git checkout v1.17` 可取回。v1.14 未单独发版，其内容随 v1.15 一并上线。
 ```
 
 ---
 
 ## 文档（Documentation）
 
-- **方法规范（中文 · 当前 v1.17）**：[简报接力.md](简报接力.md)
-- **Method Spec (English · current v1.17)**：[Brief-Relay-Framework.md](Brief-Relay-Framework.md)
-- **历史版本（v1.0 – v1.16）**：通过 git tag 锚定，[`git checkout v1.16`](https://github.com/RyanYang25/brief-relay-framework/tags) 可取回，根目录不堆副本（v1.14 未单独发版，内容随 v1.15 一并上线）
+- **方法规范（中文 · 当前 v1.18）**：[简报接力.md](简报接力.md)
+- **Method Spec (English · current v1.18)**：[Brief-Relay-Framework.md](Brief-Relay-Framework.md)
+- **历史版本（v1.0 – v1.17）**：通过 git tag 锚定，[`git checkout v1.17`](https://github.com/RyanYang25/brief-relay-framework/tags) 可取回，根目录不堆副本（v1.14 未单独发版，内容随 v1.15 一并上线）
 - **开箱模板**：[template/](template/)
 - **贡献指南**：[CONTRIBUTING.md](CONTRIBUTING.md)
 

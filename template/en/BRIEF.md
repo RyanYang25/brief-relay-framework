@@ -4,7 +4,7 @@ produced_by: Update SOP (auto/manual trigger)
 consumed_by: All agents and human successors; read at the start of every session
 update_trigger: After any status/decision/file-structure change
 last_updated: YYYY-MM-DD
-brf_version: v1.17            # required at project root (v1.16 birth check): the BRF spec version this project follows; fill at initialization
+brf_version: v1.18            # required at project root (v1.16 birth check): the BRF spec version this project follows; fill at initialization
 environment: single-machine ({ROOT}=this repo root); multi-environment projects point to the environment topology table (spec 23.2)
 upstream: context/current.md (active state), context/standards.md (constraints)
 downstream: context/current.md → context/standards.md → {meeting-notes-dir}/
@@ -51,6 +51,9 @@ downstream: context/current.md → context/standards.md → {meeting-notes-dir}/
 ```
 
 ## 3. Current Status (one line + pointer)
+
+> Give the current result, blocker and next pointer. Put planned dates under Open in current and daily events in the journal. For framework-only work, note unchanged project state in the journal action line.
+
 {one line, e.g. "v1 draft done, awaiting feedback"} → see `context/current.md`
 
 ## 4. File Index (router)

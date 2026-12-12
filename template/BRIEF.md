@@ -4,7 +4,7 @@ produced_by: 更新 SOP（自动/手动触发）
 consumed_by: 所有 Agent 与人类接手者，每次会话开头必读
 update_trigger: 任何状态/决策/文件结构变更后
 last_updated: YYYY-MM-DD
-brf_version: v1.17            # 项目根必填（v1.16 出生检查）：本项目遵循的 BRF 规范版本，新建项目照填
+brf_version: v1.18            # 项目根必填（v1.16 出生检查）：本项目遵循的 BRF 规范版本，新建项目照填
 environment: 单机（{ROOT}=本仓库根）；多环境项目填环境拓扑表指针（规范 23.2）
 upstream: context/current.md（活跃状态）、context/standards.md（约束）
 downstream: context/current.md → context/standards.md → {会议记录目录}/
@@ -52,6 +52,9 @@ downstream: context/current.md → context/standards.md → {会议记录目录}
 ```
 
 ## 三、当前状态（一句话 + 指针）
+
+> 写法：当前结果 + 阻塞 + 下一步指针。计划日期放 current 的 Open，逐日过程放流水。仅维护框架时，在流水动作行注明业务状态未变。
+
 {一句话概括当前进度，如"第一版方案完成，待反馈"} → 详见 `context/current.md`
 
 ## 四、文件索引（路由表）
