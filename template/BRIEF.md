@@ -4,7 +4,7 @@ produced_by: 更新 SOP（自动/手动触发）
 consumed_by: 所有 Agent 与人类接手者，每次会话开头必读
 update_trigger: 任何状态/决策/文件结构变更后
 last_updated: YYYY-MM-DD
-brf_version: v1.19            # 项目根必填（v1.16 出生检查）：本项目遵循的 BRF 规范版本，新建项目照填
+brf_version: v1.20            # 项目根必填（v1.16 出生检查）：本项目遵循的 BRF 规范版本，新建项目照填
 environment: 单机（{ROOT}=本仓库根）；多环境项目填环境拓扑表指针（规范 23.2）
 upstream: context/current.md（活跃状态）、context/standards.md（约束）
 downstream: context/current.md → context/standards.md → {会议记录目录}/
@@ -73,6 +73,8 @@ downstream: context/current.md → context/standards.md → {会议记录目录}
 5. 不要一次性读所有文件
 
 ## 六、会话恢复协议（跨平台接手保险）
+
+> 接续探索时，先看上次成果和用户反馈。分清已决定与暂时猜测，指出下一小步和岔路返回点。复用五行流水，随想不自动立项（第 28 章）。
 
 > 切换或恢复时区分控制端与执行端，静默变化先告知。核对项目身份、副本新鲜度、写权限和任务状态（23.4.1），写前复查基线。通过即继续，仅在歧义或覆盖风险未解时暂停相关写入，切换与证据记入流水。
 任何 Agent 重新接手本项目（新会话 / 换平台 / 中断恢复），第一步必须：

@@ -1,4 +1,4 @@
-[![Version](https://img.shields.io/badge/version-v1.19-blue)](https://github.com/RyanYang25/brief-relay-framework)
+[![Version](https://img.shields.io/badge/version-v1.20-blue)](https://github.com/RyanYang25/brief-relay-framework)
 [![License](https://img.shields.io/badge/license-MIT-green)](https://github.com/RyanYang25/brief-relay-framework/blob/main/LICENSE)
 [![Language](https://img.shields.io/badge/language-Markdown-lightgrey)](https://github.com/RyanYang25/brief-relay-framework)
 [![Platform](https://img.shields.io/badge/platform-agnostic-orange)](https://github.com/RyanYang25/brief-relay-framework)
@@ -73,6 +73,7 @@ Agent 上下文接力 / 记忆是活跃方向，BRF 与三类常见路线刻意�
 | 17 | **可选检查层、发布对账与接力验收（v1.17）** | 把"检查、对账、验收"从自觉变成机制——可选只读检查层（规范不依赖工具、工具不进公开包；脱敏 / 中英一致性 / 发布记录 lint 三项机检只定义检查项，实现自选、只报不写，人工核对仍是基线）+ 发布后对账（远程 tag / main / BRIEF stage / current Resolved / 平台入口五源一致，回读核验是发布动作的组成部分，远程读失败标未验证，CDN 缓存滞后不判失败）+ 接力验收（接手决策图谱四场景 SOP + 空白会话验收五问，与交棒侧五问对应的接收侧门） |
 | 18 | **日期判读与路径核验（v1.18）** | 25.4 补「复核顺序」三问（已经发生了什么 / 哪些只是计划 / 新流水改变了状态吗）——日期一致≠新鲜，维护不等于业务进展，期限已过不等于完成，证据不足记 UNKNOWN、不从流水或文件时间倒推进度；26.3 补「路径核验」——声明的 journal_dir 失效报异常、不静默回退其他目录，双 current 布局报歧义、不按修改时间选取；入口模板补「当前状态」写法提示（结果 + 阻塞 + 下一步指针） |
 | 19 | **允许切换与漂移复核（v1.19）** | 多设备、多 Agent、多平台可共同维护，设备与厂商不构成独占资格——23.4.1 允许切换、防止无感漂移（静默换机 / 重挂载 / 回退目录先说明再复核；同步副本与同名替代副本按同步关系 / 登记 / 用户指定定来源，可访问、同名、内容相同都不单独证明授权或新鲜度；手机可仅作控制端）+ 接手四查（项目身份 / 新鲜度 / 写权限 / 任务状态）+ 写前复查基线、变化即弃旧方案并保留双方内容 + 冲突不按文件名 / 时间 / 最后写入者择胜 + 无法消除覆盖风险时不写；19.3 单写者改为可按时段交接的职责；不可读分支改为按拓扑定位授权副本并先复核 |
+| 20 | **交互式协作与意图演化（v1.20）** | 目标常在试做与反馈中成形，接手不必等需求写全——28.1 先给可判断的成果、再说它还不能说明什么，只在不同答案真会改变下一步时问一个具体问题，五类表达线索（灵感 / 尝试 / 倾向 / 决策 / 反思）允许跳过、并存、修正，不要求用户标注阶段、不按关键词硬判；28.2 事实与理解分开（维护者推测可被推翻，但不代替授权），岔路留返回点、冲突先暂停、明确替代直接调整，演化依据按 14.6 留痕，未采纳探索只进流水、不自动立项；28.3 用 25.2 五行承载检查点，不新增表单、不复制整段聊天、不保存私密推理，也不替代 23.4.1 环境复核；28.4 只给五行做空白接手验收 |
 
 ---
 
@@ -136,9 +137,9 @@ brief-relay-framework/
 
 ## 文档（Documentation）
 
-- **方法规范（中文 · 当前 v1.19）**：[简报接力.md](简报接力.md)
-- **Method Spec (English · current v1.19)**：[Brief-Relay-Framework.md](Brief-Relay-Framework.md)
-- **历史版本（v1.0 – v1.18）**：通过 git tag 锚定，[`git checkout v1.18`](https://github.com/RyanYang25/brief-relay-framework/tags) 可取回，根目录不堆副本（v1.14 未单独发版，内容随 v1.15 一并上线）
+- **方法规范（中文 · 当前 v1.20）**：[简报接力.md](简报接力.md)
+- **Method Spec (English · current v1.20)**：[Brief-Relay-Framework.md](Brief-Relay-Framework.md)
+- **历史版本（v1.0 – v1.19）**：通过 git tag 锚定，[`git checkout v1.19`](https://github.com/RyanYang25/brief-relay-framework/tags) 可取回，根目录不堆副本（v1.14 未单独发版，内容随 v1.15 一并上线）
 - **开箱模板**：[template/](template/)
 - **贡献指南**：[CONTRIBUTING.md](CONTRIBUTING.md)
 

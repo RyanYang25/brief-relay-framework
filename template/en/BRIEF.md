@@ -4,7 +4,7 @@ produced_by: Update SOP (auto/manual trigger)
 consumed_by: All agents and human successors; read at the start of every session
 update_trigger: After any status/decision/file-structure change
 last_updated: YYYY-MM-DD
-brf_version: v1.19            # required at project root (v1.16 birth check): the BRF spec version this project follows; fill at initialization
+brf_version: v1.20            # required at project root (v1.16 birth check): the BRF spec version this project follows; fill at initialization
 environment: single-machine ({ROOT}=this repo root); multi-environment projects point to the environment topology table (spec 23.2)
 upstream: context/current.md (active state), context/standards.md (constraints)
 downstream: context/current.md → context/standards.md → {meeting-notes-dir}/
@@ -72,6 +72,8 @@ downstream: context/current.md → context/standards.md → {meeting-notes-dir}/
 5. Don't read everything at once
 
 ## 6. Session Resume Protocol (cross-platform safety)
+
+> Resume from the last result and feedback. Separate decisions from guesses. Identify the next small step and where to return after a detour. Reuse the five journal lines. Ideas do not create tasks automatically (Chapter XXVIII).
 
 > On a switch or resumption, distinguish the controller from the execution host. Disclose silent changes. Verify project identity, replica freshness, write authority and task state (23.4.1). Recheck the baseline before writing. Continue when verified. Pause only affected writes for unresolved ambiguity or overwrite risk. Log the switch and evidence in the journal.
 Whenever an agent re-takes this project (new session / platform switch / after interruption), step 1 must be:
