@@ -1,49 +1,33 @@
-# Template Usage (English)
+# Field guide · use only when triggered
 
-This folder provides a **ready-to-use template** for the BRIEF Relay Framework (BRF). Copy it into any project root and fill the placeholders—no need to read the full spec first.
+Copy [BRIEF.md](BRIEF.md), try the [example](example.md) and give the result to a fresh receiver.
 
-## One-minute start
+## Growing state or audit needs
 
-1. Copy the whole `template/en/` folder into your project root (or just its files):
+- Move active facts to [current](context/current.md) and declare state: context/current.md. Keep existing nested paths if needed. Leave scope and a pointer in the entry. Resolve ambiguous copies explicitly, never by modification time.
+- For multiple tasks use Open (question, impact, next), Decisions (date, choice, evidence, owner, scope), Resolved (result, evidence, gaps) and Archive (retirement reason, replacement). Resolve upstream decisions first. Ideas need not become tasks.
+- For traceability append five lines per topic: time and executor, action and feedback, decision or hypothesis, artifact and baseline, gaps and next step. Separate event, recording and planned dates. Link maintenance does not advance business state. Honor a declared relative journal_dir and report missing paths.
+- Verify the archive copy and keep an index. Split when a new receiver struggles to locate the next action. Size alone is advisory.
 
-   ```
-   your-project/
-   ├── BRIEF.md
-   ├── deploy-manifest.md
-   ├── project-context/
-   │   ├── context/
-   │   │   ├── current.md
-   │   │   └── standards.md
-   │   ├── references/
-   │   ├── handoffs/
-   │   ├── .working/
-   │   ├── journal/
-   │   └── changelog.md
-   └── {meeting-notes-dir}/
-   ```
+## Collaboration, devices and external work
 
-   > Note: empty directories (`references/`, `handoffs/`, `.working/`, `journal/`) and `changelog.md` are not shipped in the template package (git does not track empty directories); create them as needed after copying.
+- Record logical environments, identification, root mapping, sync source and write scope. Verify identity, freshness, permission and task on a new machine. Log reason, maintainer, executor, target, before and after baselines and conflicts. A new controller need not mean a new executor.
+- Use isolated drafts or branches. The outgoing owner stops writing and passes pending differences. The successor verifies before integrating. Preserve conflicting versions. Retest independent merges. Pause only ambiguous writes.
+- Point platform entries at BRIEF. Give external advisers only authorized sanitized material and verify advice. Before publication check authority, audience, scope, revision, privacy and attribution. Read back the target, tag and commit before reconciling entry, state, adapters, changelog and journal. Exclude credentials.
+- Use the [deployment manifest](deploy-manifest.md) for external artifacts. Hand over, archive or obtain authorization to clean temporary outputs. Test restoration before destructive changes. On closure leave the reason, destination and reopening conditions. Missing entry does not prove closure.
 
-2. Open `BRIEF.md` and replace `{project name}` etc. with your real content.
-3. Fill your meeting-notes directory name into `{meeting-notes-dir}`.
-4. On state changes, follow the "Update SOP" at the bottom of `BRIEF.md` and update linked files together—**don't edit BRIEF.md alone**.
+## Failure and learning
 
-## File roles
+After two ineffective fixes under one hypothesis record symptoms and change the evidence or method. Check for external side effects first. Retest the failing sample under original conditions and a previously passing control. Report actual limits, attempts and release conditions. With approval turn recurring omissions into [rules](context/standards.md) with triggers, actions, checks, exceptions and owners.
 
-- `BRIEF.md`: single entry + evolution engine. A new agent / platform switch reads only this to take over.
-- `context/current.md`: current state, tasks, recent decisions (with rationale). Updated most often.
-- `context/standards.md`: output specs, workflow, past pitfalls. Append-only.
-- `deploy-manifest.md`: manifest of out-of-workspace deployment artifacts (live path / purpose / workspace copy / restore method / contains-credentials + a "Not covered" section). **Keep it and write "none + determination date" even when no artifacts exist**; instances filled with true values are sensitive — never publish them, never mirror them wholesale into a cloud drive (the template itself is placeholders and ships with the package).
-- `project-context/journal/`: the session journal (v1.15) — one file per session, append-only five lines (time span / what was done / decisions / artifact paths / open items and next step). Its only purpose is to make write-back cheap enough that a long conversation cannot squeeze it out. **It is a log, not the truth**: distil it into `current.md` / `changelog.md` at close-out and merge it into `journal/archive/` monthly; never place it under `.working/` (auto-cleaned). Paired requirement: end every delivery reply with one write-back declaration line (`Write-back: <file> <time> · N open items`); a missing line counts as not delivered.
+Example acceptance: explain why returns were chosen using 7% versus 5%. Do not infer trend, cause or sending permission. After two failed font changes inspect layout and check both A and B. After an intervening edit reread before merging. Discussion can continue.
 
-## The three-piece set (relay guarantee)
+## Migrating from 1.x
 
-- **@context contract header**: an HTML comment at the top of each file declaring role & relay (who produces, who consumes, what's next).
-- **Relay baton (downstream)**: the `downstream` field tells the agent which file to touch next.
-- **Session Resume Protocol**: on platform switch / after interruption, read BRIEF + current, compare times, then work—no context lost.
+1. Capture a recoverable snapshot and record the root, branch, local changes, deployment owners, access limits, approvals, platform adapters and logging obligations. Do not modify the source during rehearsal.
+2. In an isolated copy set state to inline or the existing relative file, for example project-context/context/current.md. Keep existing recovery and update rules accessible. Preserve decisions, unresolved evidence, journal history and deployment references. Do not copy credentials.
+3. Link adapters to the entry. Keep current facts in one place. Resolve conflicts using provenance and actual differences. A newer timestamp alone does not select a winner.
+4. Give a fresh receiver the entry and linked evidence. Require the goal, source location, permission limits, a concrete next check and preserved write-back duties. Introduce a concurrent edit. The receiver must recheck before writing and continue independent work.
+5. Only after passing and receiving migration authority change the active version. Reopen through the original platform entry. If the result differs, pause writes, preserve subsequent changes separately and restore the verified snapshot in isolation before merging.
 
-## Go deeper
-
-- Full spec: `../Brief-Relay-Framework.md` (English) / `../简报接力.md` (Chinese, authoritative)
-- English intro: `../README.en.md`
-- License: `../LICENSE` (MIT)
+Package only: [core section 4](../../Brief-Relay-Framework.md). In the maintenance repository open project-context/handoffs/Brief-Relay-Framework.md. [Historical release](https://github.com/RyanYang25/brief-relay-framework/tree/v1.21).

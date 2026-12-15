@@ -1,29 +1,26 @@
-# 贡献指南 (CONTRIBUTING)
+# 贡献指南 · Contributing
 
-感谢你关注「简报接力框架 BRF」！欢迎通过 Issue 和 Pull Request 参与改进。
+先描述接手失败的真实场景和可以复现的最小例子，移除身份、路径和凭据。解释为何现有做法不足。改进优先落在示例或指南；只有所有项目都需要的规则才进入核心。
 
-## 如何贡献
+Describe a reproducible handoff failure using a sanitized example. Explain why the current approach falls short. Prefer an example or guide change unless a rule is necessary in every project.
 
-1. Fork 本仓库到你的账号；
-2. 创建特性分支：`git checkout -b feature/your-idea`；
-3. 提交改动：`git commit -m "feat: ..."`；
-4. 推送并提 PR：`git push origin feature/your-idea` → 在 GitHub 发起 Pull Request。
+## 合并前 · Before merging
 
-## 提交规范
+- 对齐双语协议、模板和例子。Keep both languages and examples aligned.
+- 用一份成功样本和一个反例验证新接手者的判断。Test a normal case and a counterexample with a fresh receiver.
+- 标明新增阅读量、兼容性和迁移方法。Explain added reading cost, compatibility and migration.
+- 保持 Markdown 独立可用。Keep the protocol usable without installing software.
 
-- 方法规范（`简报接力.md` / `Brief-Relay-Framework.md`）的修改请保持中文、结构稳定；重大调整请在 PR 描述中说明动机。
-- 模板（`template/`）的改动请确保**中英文模板保持同步**——改了一侧要同步另一侧。
-- 新增文件请遵循仓库已有的目录与命名习惯，不另起方案。
+## 版本 · Versioning
 
-## 议题（Issue）
+按实际影响面和迁移成本选择本次工作涉及的最高级别，高位递增时低位归零。给出版本理由，不重写旧标签。
 
-- 发现问题或想讨论想法，直接开 Issue。
-- 涉及方法理念的讨论，建议先在 Issue 中说明背景，便于他人理解。
+Choose the highest applicable level by scope of work and migration impact. Reset lower numbers to zero, explain the choice and preserve historical tags.
 
-## 行为准则
+| MAJOR.MINOR.PATCH | 变更 | Change |
+|---|---|---|
+| 2.0.0 → 3.0.0 | 最小契约不兼容、需要迁移 | Breaking contract or required migration |
+| 2.0.0 → 2.1.0 | 兼容的新能力或跨模块流程 | Compatible capability or workflow |
+| 2.0.0 → 2.0.1 | 局部修复、澄清或补充测试 | Local fix, clarification or test |
 
-- 友善、就事论事；尊重不同项目场景下的实践差异。
-
-## License
-
-本仓库以 MIT 许可证开源，提交即表示你的贡献在相同许可证下发布。
+[MIT](LICENSE)
