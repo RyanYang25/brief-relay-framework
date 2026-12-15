@@ -1,4 +1,4 @@
-[![Version](https://img.shields.io/badge/version-v1.20-blue)](https://github.com/RyanYang25/brief-relay-framework)
+[![Version](https://img.shields.io/badge/version-v1.21-blue)](https://github.com/RyanYang25/brief-relay-framework)
 [![License](https://img.shields.io/badge/license-MIT-green)](https://github.com/RyanYang25/brief-relay-framework/blob/main/LICENSE)
 [![Language](https://img.shields.io/badge/language-Markdown-lightgrey)](https://github.com/RyanYang25/brief-relay-framework)
 [![Platform](https://img.shields.io/badge/platform-agnostic-orange)](https://github.com/RyanYang25/brief-relay-framework)
@@ -74,6 +74,7 @@ Agent 上下文接力 / 记忆是活跃方向，BRF 与三类常见路线刻意�
 | 18 | **日期判读与路径核验（v1.18）** | 25.4 补「复核顺序」三问（已经发生了什么 / 哪些只是计划 / 新流水改变了状态吗）——日期一致≠新鲜，维护不等于业务进展，期限已过不等于完成，证据不足记 UNKNOWN、不从流水或文件时间倒推进度；26.3 补「路径核验」——声明的 journal_dir 失效报异常、不静默回退其他目录，双 current 布局报歧义、不按修改时间选取；入口模板补「当前状态」写法提示（结果 + 阻塞 + 下一步指针） |
 | 19 | **允许切换与漂移复核（v1.19）** | 多设备、多 Agent、多平台可共同维护，设备与厂商不构成独占资格——23.4.1 允许切换、防止无感漂移（静默换机 / 重挂载 / 回退目录先说明再复核；同步副本与同名替代副本按同步关系 / 登记 / 用户指定定来源，可访问、同名、内容相同都不单独证明授权或新鲜度；手机可仅作控制端）+ 接手四查（项目身份 / 新鲜度 / 写权限 / 任务状态）+ 写前复查基线、变化即弃旧方案并保留双方内容 + 冲突不按文件名 / 时间 / 最后写入者择胜 + 无法消除覆盖风险时不写；19.3 单写者改为可按时段交接的职责；不可读分支改为按拓扑定位授权副本并先复核 |
 | 20 | **交互式协作与意图演化（v1.20）** | 目标常在试做与反馈中成形，接手不必等需求写全——28.1 先给可判断的成果、再说它还不能说明什么，只在不同答案真会改变下一步时问一个具体问题，五类表达线索（灵感 / 尝试 / 倾向 / 决策 / 反思）允许跳过、并存、修正，不要求用户标注阶段、不按关键词硬判；28.2 事实与理解分开（维护者推测可被推翻，但不代替授权），岔路留返回点、冲突先暂停、明确替代直接调整，演化依据按 14.6 留痕，未采纳探索只进流水、不自动立项；28.3 用 25.2 五行承载检查点，不新增表单、不复制整段聊天、不保存私密推理，也不替代 23.4.1 环境复核；28.4 只给五行做空白接手验收 |
+| 21 | **目标校验与结果验证（v1.21）** | 做完不等于有用：29.1 动工前先设想计划已全部完成、用户是否仍会遇到原问题（要解决什么 / 怎么做 / 怎样算完成；目标仍在形成时按第 28 章说明本轮减少哪项不确定性），简单任务直接处理、不逐题询问；29.2 按阶段选证据——探索 / 试做 / 实施与交付三行对照，各自能支撑什么判断、仍不能据此声称什么（样例差异≠用户已选定，注明条件下复现≠全环境适用，导出成功≠目标阅读器可读，主路径通过≠未测的部署与同步也成功）；29.3 三省以 17.1 四段声明收口（已验证 / 部分验证 / 未验证 / 受阻，已测失败直说失败；同一假设两次修复无效即停止原样重试、换证据或路径，修复后按原条件重测失败样本并回归一个正常样本；可能重复扣费 / 外发 / 覆盖时首次异常先核实是否已生效）；29.4 重复疏漏进 25.2 现有流水、提炼检查项经认可后更新清单，给 BRF 自身加规则前先问损失 / 覆盖 / 维护成本；章末刻意不纳入表单化与固定打印模板、以退出码或 dry-run 代替结果验证、未测环境默认成功、无新证据的重复重试 |
 
 ---
 
@@ -130,16 +131,16 @@ brief-relay-framework/
 └── 方法规范（权威交付物，根目录·去版本后缀）
     ├── 简报接力.md                          ← 方法规范（中文，当前版）
     └── Brief-Relay-Framework.md            ← Method Spec (English, current)
-> 历史版本（v1.0–v1.18）已通过 git tag 锚定，不在根目录堆副本；`git checkout v1.18` 可取回。v1.14 未单独发版，其内容随 v1.15 一并上线。
+> 历史版本（v1.0–v1.20）已通过 git tag 锚定，不在根目录堆副本；`git checkout v1.20` 可取回。v1.14 未单独发版，其内容随 v1.15 一并上线。
 ```
 
 ---
 
 ## 文档（Documentation）
 
-- **方法规范（中文 · 当前 v1.20）**：[简报接力.md](简报接力.md)
-- **Method Spec (English · current v1.20)**：[Brief-Relay-Framework.md](Brief-Relay-Framework.md)
-- **历史版本（v1.0 – v1.19）**：通过 git tag 锚定，[`git checkout v1.19`](https://github.com/RyanYang25/brief-relay-framework/tags) 可取回，根目录不堆副本（v1.14 未单独发版，内容随 v1.15 一并上线）
+- **方法规范（中文 · 当前 v1.21）**：[简报接力.md](简报接力.md)
+- **Method Spec (English · current v1.21)**：[Brief-Relay-Framework.md](Brief-Relay-Framework.md)
+- **历史版本（v1.0 – v1.20）**：通过 git tag 锚定，[`git checkout v1.20`](https://github.com/RyanYang25/brief-relay-framework/tags) 可取回，根目录不堆副本（v1.14 未单独发版，内容随 v1.15 一并上线）
 - **开箱模板**：[template/](template/)
 - **贡献指南**：[CONTRIBUTING.md](CONTRIBUTING.md)
 

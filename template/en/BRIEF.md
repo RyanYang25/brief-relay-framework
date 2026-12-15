@@ -4,7 +4,7 @@ produced_by: Update SOP (auto/manual trigger)
 consumed_by: All agents and human successors; read at the start of every session
 update_trigger: After any status/decision/file-structure change
 last_updated: YYYY-MM-DD
-brf_version: v1.20            # required at project root (v1.16 birth check): the BRF spec version this project follows; fill at initialization
+brf_version: v1.21            # required at project root (v1.16 birth check): the BRF spec version this project follows; fill at initialization
 environment: single-machine ({ROOT}=this repo root); multi-environment projects point to the environment topology table (spec 23.2)
 upstream: context/current.md (active state), context/standards.md (constraints)
 downstream: context/current.md → context/standards.md → {meeting-notes-dir}/
@@ -81,6 +81,9 @@ read BRIEF.md + context/current.md → compare update times → reconcile if inc
 This framework does not rely on "auto-sync on interruption"; it relies on the resume protocol + incremental checkpointing to avoid losing context.
 
 ## 7. Update SOP (mandatory)
+
+> Identify the uncertainty to reduce or outcome to deliver. Under 17.1, report the entry point, evidence and gaps. A passing step cannot prove the full outcome. After two failed fixes under one hypothesis, change the evidence and retest (Chapter XXIX).
+
 <!-- On "update brief/status", find the matching scenario first, then update linked files together—don't edit this file alone.
      Full SOP (7 scenarios) is in the spec Brief-Relay-Framework.md chapter 8. -->
 - New meeting note → store in {meeting-notes-dir}/ → update current.md → sync this file's "current status"

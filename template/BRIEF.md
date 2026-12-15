@@ -4,7 +4,7 @@ produced_by: 更新 SOP（自动/手动触发）
 consumed_by: 所有 Agent 与人类接手者，每次会话开头必读
 update_trigger: 任何状态/决策/文件结构变更后
 last_updated: YYYY-MM-DD
-brf_version: v1.20            # 项目根必填（v1.16 出生检查）：本项目遵循的 BRF 规范版本，新建项目照填
+brf_version: v1.21            # 项目根必填（v1.16 出生检查）：本项目遵循的 BRF 规范版本，新建项目照填
 environment: 单机（{ROOT}=本仓库根）；多环境项目填环境拓扑表指针（规范 23.2）
 upstream: context/current.md（活跃状态）、context/standards.md（约束）
 downstream: context/current.md → context/standards.md → {会议记录目录}/
@@ -82,6 +82,9 @@ downstream: context/current.md → context/standards.md → {会议记录目录}
 本框架不依赖"中断时自动同步"，靠恢复协议 + 增量落盘保证不丢上下文。
 
 ## 七、更新 SOP（强制遵循）
+
+> 动工前确认本轮要减少的疑问或交付的实际效果。交付时按 17.1 说明从哪个入口验证了什么、哪些未验。局部通过不代表整体完成。同一假设两次修复无效就换证据再复测（第 29 章）。
+
 <!-- 收到"更新 brief / 状态"指令时，必须先找对应场景，再联动更新，不要只改本文件。
      完整 SOP（7 个场景）见方法规范 简报接力.md 第八章。 -->
 - 新会议纪要 → 存 {会议记录目录}/ → 更新 current.md → 同步本文件"当前状态"
