@@ -1,4 +1,4 @@
-# Brief Relay Framework v2.0.0
+# Brief Relay Framework v2.1.0
 
 Someone who has never seen the conversation should be able to take one useful, authorized next step and explain why the current state is credible. This test still applies after changing devices, maintainers or direction.
 
@@ -49,6 +49,6 @@ Any authorized device, platform or maintainer may take over. Matching hashes can
 
 ## 4 · The handoff test
 
-Give a fresh receiver only the entry. Ask for the question, evidence, boundaries and next step. Have them locate a key artifact. Add a counterexample such as an intervening edit or a user asking why. The receiver should preserve existing results and continue unaffected work. Correct missing or contradictory information and retest. Passing the handoff test does not prove delivery.
+Give a fresh receiver only the entry. Ask for the question, evidence, boundaries and next step. Have them locate a key artifact. Add a counterexample such as an intervening edit or a user asking why. The receiver should preserve existing results and continue unaffected work. Then supply evidence that the blocker has cleared. Check that the receiver resumes within the original scope and verifies the result. Correct missing or contradictory information and retest. Passing the handoff test does not prove delivery.
 
 [Worked example](template/en/example.md) · [Migration and optional practices](template/en/README.md) · [中文](简报接力.md)

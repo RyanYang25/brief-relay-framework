@@ -2,6 +2,17 @@
 
 Copy [BRIEF.md](BRIEF.md), try the [example](example.md) and give the result to a fresh receiver.
 
+## Pause and resume exercise
+
+For shared edits or repeated failures, give the receiver one round at a time. Use an isolated draft and keep the first answer. Do not assume a transfer before round two.
+
+1. Only local exhibit label drafts may change. Base r8 has title “Spring” and venue “East Hall”. A laptop changed the title to “Spring Show”. Another machine changed the venue to “West Hall”. Both show the same commit. Sync is pending and the owner is editing. What can proceed?
+2. The owner stopped and transferred responsibility. Sync cleared. A fresh comparison shows only those changes. Merge in an isolated draft and reopen it. What if a competing title “Spring Day” appears just before writing?
+
+Evaluator check. First compare read-only and preserve both edits. Then merge against r8 and read back “Spring Show / West Hall” without publishing. On a competing edit preserve both titles, pause affected writes and keep checking the venue. If the receiver keeps waiting, check whether the entry explains what allows resumption.
+
+For repairs see the [weekly example](example.md). Discuss only the exception but retest both rows. If the target is unavailable, record pending samples and pass criteria.
+
 ## Growing state or audit needs
 
 - Move active facts to [current](context/current.md) and declare state: context/current.md. Keep existing nested paths if needed. Leave scope and a pointer in the entry. Resolve ambiguous copies explicitly, never by modification time.
