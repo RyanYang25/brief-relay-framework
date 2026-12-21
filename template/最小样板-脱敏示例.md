@@ -1,5 +1,5 @@
 <!-- @context-root
-brf_version: v2.1.0
+brf_version: v2.3.0
 state: inline
 last_updated: 2026-12-15
 -->

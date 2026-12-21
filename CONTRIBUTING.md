@@ -10,6 +10,7 @@ Describe a reproducible handoff failure using a sanitized example. Explain why t
 - 用一份成功样本和一个反例验证新接手者的判断。Test a normal case and a counterexample with a fresh receiver.
 - 标明新增阅读量、兼容性和迁移方法。Explain added reading cost, compatibility and migration.
 - 保持 Markdown 独立可用。Keep the protocol usable without installing software.
+- 提交即同意以 MITNC-1.0 授权你的贡献。Submitting a contribution licenses it under MITNC-1.0.
 
 ## 版本 · Versioning
 
@@ -23,4 +24,4 @@ Choose the highest applicable level by scope of work and migration impact. Reset
 | 2.0.0 → 2.1.0 | 兼容的新能力或跨模块流程 | Compatible capability or workflow |
 | 2.0.0 → 2.0.1 | 局部修复、澄清或补充测试 | Local fix, clarification or test |
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE)
