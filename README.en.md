@@ -1,5 +1,5 @@
 # Brief Relay Framework
-[中文](README.md) · current version: v2.3.0
+[中文](README.md) · current version: v2.4.0
 
 **Close the chat. Can someone else still tell what to do, why and when to stop?**
 
@@ -10,6 +10,8 @@ BRF keeps the minimum useful context in Markdown across devices, people and agen
 3. Try the [weekly report](template/en/example.md). Fill gaps exposed by the handoff. No empty directories required.
 
 [Core protocol](Brief-Relay-Framework.md) · [Field guide and migration](template/en/README.md) · [Contributing](CONTRIBUTING.md) · [MITNC-1.0](LICENSE)
+
+2.4.0 supports multiple starting points with one owner for each fact. See [platform setup](template/en/README.md).
 
 ## License: MIT terms, Anthropic excluded
 

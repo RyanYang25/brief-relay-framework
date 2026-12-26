@@ -1,8 +1,9 @@
 <!-- @context-root
-brf_version: v2.3.0
+brf_version: v2.4.0
 state: inline
 last_updated: YYYY-MM-DD
 -->
+<!-- For platform files register backlinks per the guide. Reconcile unique facts at handoff. -->
 # [Project] · [maintainer]
 
 **Scope** — [How to recognize this root, permitted changes and limits.]

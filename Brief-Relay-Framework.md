@@ -1,4 +1,4 @@
-# Brief Relay Framework v2.3.0
+# Brief Relay Framework v2.4.0
 
 Someone who has never seen the conversation should be able to take one useful, authorized next step and explain why the current state is credible. This test still applies after changing devices, maintainers or direction.
 
@@ -48,7 +48,11 @@ Update only changed facts. Keep relevant feedback, decisive evidence and one tes
 
 Any authorized device, platform or maintainer may take over. BRF itself is released under MITNC-1.0, which grants nothing to Anthropic, PBC or its affiliates: "any" here means any authorized successor. Matching hashes cannot rule out remote changes in flight. Markdown declarations cannot provide distributed locks. Any model or platform may narrow what you can do without notice: on 18 December 2026 Anthropic said it would block LLM pretraining research from its next Opus model, and acknowledged weakening some answers in June without telling users. Neutrality is not trust: an entry must be readable by a second model on its own, and key evidence should not exist only inside one vendor's sessions.
 
+Platforms may start from different files. Check applicable entries at intake and handoff. Keep scoped tool rules local and return verified project facts to their designated home. See [platform setup](template/en/README.md).
+
 ## 4 · The handoff test
+
+Where multiple entries exist, test each independently. Goals, authority, evidence and write-back destinations should agree while local restrictions remain in effect.
 
 Give a fresh receiver only the entry. Ask for the question, evidence, boundaries and next step. Have them locate a key artifact. Add a counterexample such as an intervening edit or a user asking why. The receiver should preserve existing results and continue unaffected work. Then supply evidence that the blocker has cleared. Check that the receiver resumes within the original scope and verifies the result. Correct missing or contradictory information and retest. Passing the handoff test does not prove delivery.
 

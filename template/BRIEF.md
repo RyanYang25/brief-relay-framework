@@ -1,8 +1,9 @@
 <!-- @context-root
-brf_version: v2.3.0
+brf_version: v2.4.0
 state: inline
 last_updated: YYYY-MM-DD
 -->
+<!-- 若有平台入口，按使用说明登记回链。收尾核实并回收独有事实。 -->
 # [项目名] · [维护者]
 
 **范围**　[如何识别项目根、可做什么、禁止什么。]

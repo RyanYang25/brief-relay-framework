@@ -1,5 +1,5 @@
 # 简报接力框架 BRF
-[![Version](https://img.shields.io/badge/version-v2.3.0-blue)](简报接力.md) · [English](README.en.md)
+[![Version](https://img.shields.io/badge/version-v2.4.0-blue)](简报接力.md) · [English](README.en.md)
 
 **关掉聊天窗口，下一位接手者还能判断该做什么、凭什么做、哪里必须停吗？**
 
@@ -10,6 +10,8 @@ BRF 用一份 Markdown 入口保存能继续工作的最小上下文，适合跨
 3. 比较回答和[周报样例](template/最小样板-脱敏示例.md)。缺什么就补什么，不必预建空目录。
 
 [核心协议](简报接力.md) · [按需扩展与 1.x 迁移](template/使用说明.md) · [贡献](CONTRIBUTING.md) · [MITNC-1.0](LICENSE)
+
+2.4.0 支持多个平台从各自入口接手。项目事实只维护一份，参见[平台接入](template/使用说明.md)。
 
 ## 许可：MIT 的条款，排除 Anthropic
 

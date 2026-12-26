@@ -2,6 +2,29 @@
 
 Copy [BRIEF.md](BRIEF.md), try the [example](example.md) and give the result to a fresh receiver.
 
+## Platform entry and reconciliation
+
+The main entry works alone. Check the project root and relevant task directories for tool instructions. Optionally declare one file per line in the main entry header. Paths are root-relative and directories define scope. Example only.
+
+~~~text
+adapter: required AGENTS.md
+adapter: optional docs/AGENTS.md
+adapter: blocked unused.md
+~~~
+
+Use required for mandatory files, optional for allowed files and blocked for prohibited files. Presence grants no permission. With authorization maintain only the block below. Preserve surrounding text. Link relative to the file, e.g. ../BRIEF.md in a child directory or KB-BRIEF.md for a custom root.
+
+~~~markdown
+<!-- brf-link:start -->
+Read the [project entry](BRIEF.md) for authority, evidence and write-back locations.
+Keep only tool-specific rules here. Verify and return unique progress. Preserve conflicts.
+<!-- brf-link:end -->
+~~~
+
+Check on arrival and before handoff. If regeneration loses the link, compare first and fix the generator if controlled. Report duplicate markers, out-of-scope paths, read-only files or unknown sources. Avoid blind execution, overwrites and link loops. Respect local limits and pause only affected writes on conflicting authority.
+
+If only a tool file claims delivery, check the receipt. Until verified record source, impact and next check. Then update state and logs as agreed. Keep shared rules in standards and tool settings local. Reopen the main entry alone before removing duplicates with permission. Retest each route and check that repeat visits do not duplicate records.
+
 ## Pause and resume exercise
 
 For shared edits or repeated failures, give the receiver one round at a time. Use an isolated draft and keep the first answer. Do not assume a transfer before round two.
